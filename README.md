@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # mijn-eerste-vue-app
 
 This template should help get you started developing with Vue 3 in Vite.
@@ -36,3 +37,12 @@ npm run dev
 ```sh
 npm run build
 ```
+=======
+VUE.JS to do app
+
+project VUE.JS
+Voer deze commando's uit in de terminal:
+bash
+npm install
+npm run dev
+>>>>>>> 33020cd70018fa39e738f7d5540a14561a2eec8f
